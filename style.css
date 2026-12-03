@@ -1,0 +1,64 @@
+.carte-image {
+    gap: 10px;
+    justify-content: left;
+    margin: 20px;
+    border: 6px solid yellow;
+    border-radius: 20px;
+}
+
+.Affichage {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    flex-direction: column;
+    border: 3px solid white;
+    border-radius: 20px;
+}
+
+.outline-principale {
+    border: 6px solid white;
+    border-radius: 30px;
+    gap: 20px;
+    display: flex;
+    padding: 15px;
+    flex: 1;
+}
+
+aside {
+    padding: 10px;
+    border: 3px solid white;
+    border-radius: 20px;
+    flex: 1;
+    height: fit-content;
+    width: fit-content;
+    color: white;
+}
+
+header {
+    background-color: rgb(255, 111, 0);
+    border: 6px solid white;
+    border-radius: 20px;
+    padding: 10px;
+    flex: 1;
+}
+
+.menu {
+    display: grid;
+    gap: 20px;
+}
+
+.Base {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: left;
+}
+
+body {
+    background-color: black;
+}
+
+
+.tri {
+    width: fit-content;
+    height: fit-content;
+}
