@@ -1,69 +1,142 @@
-.carte-image {
-    gap: 10px;
-    justify-content: left;
-    margin: 20px;
-    border: 6px solid yellow;
-    border-radius: 20px;
-}
-
 .Affichage {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    flex-direction: column;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
     border: 3px solid white;
     border-radius: 20px;
+    padding: 15px;
+    min-width: 0;
 }
 
+
+.outline-carte{
+    width: 100%;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    padding: 10px;
+}
 .outline-principale {
+    width: 100%;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
     border: 6px solid white;
     border-radius: 30px;
-    gap: 20px;
-    display: flex;
-    padding: 15px;
-    flex: 1;
+    margin-top: 15px;
+    justify-content: space-between ;
 }
 
 aside {
-    padding: 10px;
+    flex: 0 0 200px;
+    padding: 16px;
     border: 3px solid white;
     border-radius: 20px;
-    flex: 1;
-    height: fit-content;
-    width: fit-content;
     color: white;
-}
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}  
 
 header {
     background: #ff6600;
-    background: radial-gradient(circle at left, #FF6600 0%, #000000 40%);
+    background: radial-gradient(circle at left, #FF6600 0%, #000000 30%);
     border: 6px solid white;
     border-radius: 20px;
     padding: 10px;
-    flex: 1;
-}
-
-.menu {
-    display: grid;
-    grid-template-columns: auto;
-    gap: 20px;
-    justify-content: end;  
+    color: white;
 }
 
 .Base {
-    display: flex;
+    display: grid;
+    grid-template-rows: minmax(2,1fr);
     gap: 20px;
     padding: 20px;
-    justify-content: left;
+    align-items: center;
+    display: grid;
+}
+
+
+
+.Base .menu {
+    justify-self: end;
+}
+
+.tri {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
     background-color: black;
 }
 
+main {
+    max-width:1200px;
+    height:500px;
+    margin:50px auto;
+}
 
-.tri {
-    flex: auto;
-    align-items: center;
-    justify-content: center;
+.carte-home {
+    width: 100%;
+    height:auto;
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+    border-color: #FF6600;
+}
+
+.gokussg {
+    background-image: url("./godku.jpg");
+    height: 600px;
+}
+
+.hitku {
+    background-image: url("./hitku.jpg");
+    height: 600px;
+}
+
+.Vegeta-ssg {
+    background-image: url("./ssg vegeta.jpg");
+    height: 600px;
+}
+
+
+
+.Gohan {
+    background-image: url("./gohan.jpg");
+    height: 600px;
+}
+
+
+
+.Gogeta-ssj {
+    background-image: url("./gogeta.jpg");
+    height: 600px;
+}
+
+
+
+.Janemba {
+    background-image: url("./janemba.jpg");
+    height: 600px;
+}
+
+
+.Piccolo {
+    background-image: url("./piccolo.jpg");
+    height: 600px;
+}
+
+
+.Vegeta-ssj4 {
+    background-image: url("./vegeta.jpg");
+    height: 600px;
 }
 
