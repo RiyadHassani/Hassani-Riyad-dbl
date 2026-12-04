@@ -34,7 +34,8 @@ aside {
 }
 
 header {
-    background-color: rgb(255, 111, 0);
+    background: #ff6600;
+    background: radial-gradient(circle at left, #FF6600 0%, #000000 40%);
     border: 6px solid white;
     border-radius: 20px;
     padding: 10px;
@@ -43,7 +44,9 @@ header {
 
 .menu {
     display: grid;
+    grid-template-columns: auto;
     gap: 20px;
+    justify-content: end;  
 }
 
 .Base {
@@ -59,6 +62,8 @@ body {
 
 
 .tri {
-    width: fit-content;
-    height: fit-content;
+    flex: auto;
+    align-items: center;
+    justify-content: center;
 }
+

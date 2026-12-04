@@ -1,0 +1,140 @@
+/* =====================================================
+   style.css : la feuille de style de Pixel Arena
+   Tu écris tout ici, atelier après atelier.
+   ===================================================== */
+
+body {
+   margin: 0;
+   font-family: 'trebuchet ms';
+   background-color: #0E0B1F;
+   color: #f2f0ff;
+
+}
+
+.entete {
+   background-color: #070512;
+   padding: 10px 30px;
+   justify-content: space-between;
+}
+
+.pied {
+   background-color: #070512;
+   padding: 10px 30px;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+a {
+   color: #00e5ff;
+}
+
+.logo {
+   font-size: 24px;
+   font-weight: bold;
+   color: #ff3d8b;
+}
+
+img {
+   max-width: 100%;
+}
+
+.hero {
+   background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),url("../img/hero.jpg");
+   background-size: cover;
+   background-position: center;
+   padding: 80px 30px;
+   border-radius: 16px;
+}
+
+main {
+   max-width: 1000px;
+   padding: 20px;
+   align-items: center;
+}
+
+.carte {
+   background-color: #1B1638;
+   padding: 14px;
+   border-radius: 16px;
+}
+
+.carte img{
+   width: 100%;
+   border-radius: 10px;
+}
+
+* {
+   box-sizing: border-box;
+}
+
+main {
+   max-width: 1000px;
+   margin: 0 auto;
+   padding: 20px;
+}
+
+.entete,
+.pied {
+   padding: 10px 30px;
+   display: flex;
+   align-items: center;
+}
+
+.badge {
+   display: inline-block;
+   padding: 4px 12px;
+   border-radius: 20px;
+   background-color: #ff3d8b;
+   color: white;
+}
+
+.bouton {
+   display: inline-block;
+   padding: 12px 26px;
+   border-radius: 20px;
+   background-color: #00e5ff;
+   color: #1B1638;
+   font-weight: bold;
+   text-decoration: none;
+}
+
+.menu {
+   list-style: none;
+   padding: 0px;
+   display: flex;
+   gap: 24px;
+}
+
+.reseaux {
+   list-style: none;
+   padding: 0px;
+   display: flex;
+   gap: 16px;
+}
+
+.menu a {
+   color: white;
+   text-decoration: none;
+}
+
+.grille {
+   display: grid;
+   grid-template-columns: repeat(4,1fr);
+   gap: 20px;
+
+}
+
+.tournois {
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap: 20px;
+   margin-top: 40px;
+}
+
+.bloc {
+   background-color: #1B1638;
+   padding: 16px;
+   border-radius: 16px;
+   border: #ff3d8b;
+}
