@@ -1,34 +1,29 @@
-.Affichage {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
-    border: 3px solid white;
-    border-radius: 20px;
-    padding: 15px;
-    min-width: 0;
-}
-
-
 .outline-carte{
-    width: 100%;
-    height: fit-content;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0,1fr));
+    /* width: fit-content; */
+    /* height: fit-content; */
+    display: flex;
     padding: 10px;
+    gap: 20px;
+    border: 6px solid white;
+    border-radius: 20px;
+    padding: 10px;
+    gap: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
 }
 .outline-principale {
-    width: 100%;
     display: flex;
-    gap: 15px;
-    padding: 15px;
+    padding: 10px;
     border: 6px solid white;
     border-radius: 30px;
-    margin-top: 15px;
-    justify-content: space-between ;
+    /* justify-content: space-between; */
+    /* flex-direction: row; */
+    gap: 15px;
 }
 
 aside {
     flex: 0 0 200px;
+    height: fit-content;
     padding: 16px;
     border: 3px solid white;
     border-radius: 20px;
@@ -48,14 +43,14 @@ header {
 }
 
 .Base {
-    display: grid;
+    /* display: grid; */
     grid-template-rows: minmax(2,1fr);
     gap: 20px;
     padding: 20px;
     align-items: center;
-    display: grid;
+    display: flex;
+    justify-content: space-between;
 }
-
 
 
 .Base .menu {
@@ -65,6 +60,10 @@ header {
 .tri {
     width: 100%;
     box-sizing: border-box;
+}
+
+.menu:hover {
+    background-color: aqua;
 }
 
 * {
@@ -79,64 +78,55 @@ body {
 
 main {
     max-width:1200px;
-    height:500px;
+    /* height:500px; */
     margin:50px auto;
 }
 
 .carte-home {
-    width: 100%;
-    height:auto;
+    /* width: fit-content; */
+    /* height:fit-content; */
     background-size: cover;
     background-position: center;
     border-radius: 16px;
-    border-color: #FF6600;
+    border: 4px solid #FF6600;
+    width: 300px;
+    height: 600px;
 }
 
 .gokussg {
     background-image: url("./godku.jpg");
-    height: 600px;
 }
 
 .hitku {
     background-image: url("./hitku.jpg");
-    height: 600px;
 }
 
 .Vegeta-ssg {
     background-image: url("./ssg vegeta.jpg");
-    height: 600px;
 }
-
-
 
 .Gohan {
     background-image: url("./gohan.jpg");
-    height: 600px;
 }
 
 
 
 .Gogeta-ssj {
     background-image: url("./gogeta.jpg");
-    height: 600px;
 }
 
 
 
 .Janemba {
     background-image: url("./janemba.jpg");
-    height: 600px;
 }
 
 
 .Piccolo {
     background-image: url("./piccolo.jpg");
-    height: 600px;
 }
 
 
 .Vegeta-ssj4 {
     background-image: url("./vegeta.jpg");
-    height: 600px;
 }
-
