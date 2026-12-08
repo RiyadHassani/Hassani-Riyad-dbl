@@ -144,12 +144,39 @@ aside > h2:hover {
 }
 
 #burger {
-    background: #DDF849;
+    background: orangered;
     padding: 10px 15px;
     border: none;
     border-radius: 6px;
     cursor: pointer;
     display: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#theme {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+body.dark {
+    background-color: white;
+}
+
+body.dark main,
+body.dark aside {
+    color: black;
+}
+
+body.dark aside,
+body.dark .outline-carte {
+    border-color: black;
 }
 
 

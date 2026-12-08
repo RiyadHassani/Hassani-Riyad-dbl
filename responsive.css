@@ -1,16 +1,15 @@
 @media (max-width: 767px) {
   .carte-home {
-  justify-content: center;
+    justify-content: center;
   }
 
   .outline-principale {
-    display: flex;
-    flex-direction: column-reverse;
-    border-color:orangered ;
+    border-color: orangered;
   }
 
   .Base {
     border-color: orangered;
+    flex-wrap: wrap;
   }
 
   .outline-carte {
@@ -18,9 +17,25 @@
     width: fit-content;
   }
 
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+  }
+
+  #burger {
+    display: block;
+  }
+
   .menu {
-    display:flex;
-    flex-wrap:wrap;
+    display: none;
+    width: 100%;
+  }
+
+  .menu.ouverte {
+    display: flex;
+    flex-wrap: wrap;
     justify-content: space-around;
   }
 }
