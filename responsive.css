@@ -1,5 +1,20 @@
 @media (max-width: 767px) {
-  .coda{
-    
+  .carte-home {
+  justify-content: center;
+  }
+
+  .outline-principale {
+    display: flex;
+    flex-direction: column-reverse;
+    border-color:orangered ;
+  }
+
+  .Base {
+    border-color: orangered;
+  }
+
+  .outline-carte {
+    justify-content: center;
+    width: fit-content;
   }
 }
