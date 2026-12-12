@@ -29,9 +29,14 @@ header {
     padding: 20px;
 }
 
+.Base > h1 {
+    position:relative;
+    left: -120px;
+}
+
 .menu {
-    display: flex;
-    gap: 20px;
+    display: grid;
+    gap: 50px;
     list-style: none;
 }
 
@@ -41,6 +46,7 @@ header {
     border: 10px solid #FF6600;
     background-color: #FF6600;
     border-radius: 10px;
+    font-size: xx-large;
 }
 
 nav li:hover {
@@ -70,32 +76,6 @@ nav li:hover {
     border: 3px solid white;
     border-radius: 20px;
     justify-content: center;
-}
-
-aside {
-    height: fit-content;
-    padding: 20px;
-    border: 3px solid white;
-    border-radius: 20px;
-    color: white;
-    display: flex;
-    flex-wrap: wrap;
-    font-size: larger;
-    gap: 20px;
-    justify-content: center;
-    justify-content: space-around;
-}
-
-aside > h2 {
-    border: 6px solid orangered;
-    border-radius: 20px;
-    background-color: orangered;
-}
-
-aside > h2:hover {
-    background-color: #000000;
-    color: orangered;
-    border: 6px solid orangered;
 }
 
 .carte-home {
@@ -171,12 +151,17 @@ body.dark {
 
 body.dark main,
 body.dark aside {
-    color: black;
+    color: white;
 }
 
 body.dark aside,
 body.dark .outline-carte {
     border-color: black;
+}
+
+body.dark header {
+    background: radial-gradient(circle at left, #FF6600 0%, white 60%);;
+    color: black;
 }
 
 

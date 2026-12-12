@@ -12,6 +12,15 @@
     flex-wrap: wrap;
   }
 
+  .Base > h1 {
+    position: relative;
+    left: +1px;
+  }
+
+  .logo {
+    display: none;
+  }
+
   .outline-carte {
     justify-content: center;
     width: fit-content;
