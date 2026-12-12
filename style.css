@@ -258,9 +258,10 @@ body.dark header {
     border-radius: 20px;
     width: 50%; 
     height: fit-content;
+    padding: 20px;
 }
 
-.hitku-desc  {
+.carte-desc  {
     width: 20%;
     border: 6px solid orangered;
     border-radius: 20px;
@@ -274,4 +275,5 @@ body.dark header {
     margin: 20px;
     align-items: center;
     justify-content: center;
+    padding: 20px;
 }
