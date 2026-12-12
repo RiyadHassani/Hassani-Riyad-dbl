@@ -200,3 +200,18 @@ body.dark header {
 .Vegeta-ssj4 {
     background-image: url("./vegeta.jpg");
 }
+
+.FAQ {
+    color: white;
+    display: grid;
+    text-align: center;
+    padding: 20px;
+    gap: 20px;
+    border: 6px solid orangered;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.FAQ strong {
+    color: orangered;
+}
