@@ -47,4 +47,31 @@
     flex-wrap: wrap;
     justify-content: space-around;
   }
+
+  .outline-description {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .outline-description {
+
+  }
+
+  .carte-desc {
+    width: 100%;
+  }
+
+  .Base strong {
+    font-size: 20px;
+  }
+
+  .Base {
+    background-color: black;
+  }
+
+  .description {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
 }

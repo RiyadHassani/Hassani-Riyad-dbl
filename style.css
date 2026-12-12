@@ -34,6 +34,11 @@ header {
     left: -120px;
 }
 
+.Base strong {
+    font-size: 70px;
+    font-family:cursive
+}
+
 .menu {
     display: grid;
     gap: 50px;
@@ -147,12 +152,12 @@ nav {
 }
 
 body.dark {
-    background-color: white;
+    background-color: beige;
 }
 
 body.dark main,
 body.dark aside {
-    color: white;
+    color:  beige;
 }
 
 body.dark aside,
@@ -161,7 +166,7 @@ body.dark .outline-carte {
 }
 
 body.dark header {
-    background: radial-gradient(circle at left, #FF6600 0%, white 60%);
+    background: beige 
     ;
     color: black;
 }
