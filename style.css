@@ -29,8 +29,8 @@ header {
     padding: 20px;
 }
 
-.Base > h1 {
-    position:relative;
+.Base>h1 {
+    position: relative;
     left: -120px;
 }
 
@@ -107,6 +107,7 @@ nav li:hover {
     opacity: 1;
 }
 
+
 .carte-home a {
     position: absolute;
     inset: 0;
@@ -160,7 +161,8 @@ body.dark .outline-carte {
 }
 
 body.dark header {
-    background: radial-gradient(circle at left, #FF6600 0%, white 60%);;
+    background: radial-gradient(circle at left, #FF6600 0%, white 60%);
+    ;
     color: black;
 }
 
@@ -246,4 +248,30 @@ body.dark header {
 
 .contact h1 {
     color: #FF6600;
+}
+
+.description {
+    color: orange;
+    text-align: center;
+    border: 6px solid orangered;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 50%; 
+    height: fit-content;
+}
+
+.hitku  {
+    width: 20%;
+    border: 6px solid orangered;
+    border-radius: 20px;
+    margin: 30px;
+}
+
+.outline-description {
+    display: flex;
+    border: 6px solid orangered;
+    border-radius: 20px;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
 }
