@@ -214,4 +214,36 @@ body.dark header {
 
 .FAQ strong {
     color: orangered;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.FAQ p {
+    color: green;
+}
+
+.FAQ h1 {
+    color: #FF6600;
+}
+
+.contact {
+    color: white;
+    display: grid;
+    text-align: center;
+    padding: 20px;
+    gap: 20px;
+    border: 6px solid orangered;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.contact h2 {
+    color: #FF6600;
+}
+
+.contact p {
+    color: green;
+}
+
+.contact h1 {
+    color: #FF6600;
 }
